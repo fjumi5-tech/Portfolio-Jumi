@@ -1,0 +1,6 @@
+{
+  "name": "Jumi Academic Portfolio",
+  "description": "Academic portfolio of Jumi, Senior University Librarian & Information Management Professional specializing in KOHA, MARC21, DSpace, Research4Life, and information literacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
